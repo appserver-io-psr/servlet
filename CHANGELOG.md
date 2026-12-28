@@ -1,3 +1,15 @@
+# Version 5.0.0
+
+## Bugfixes
+
+* None
+
+## Features
+
+* Compatibility with PHP 8 (requires at least 8.2)
+* setException() of the servlet request/response accepts every \Throwable
+* Switch unit tests to PHPUnit 10.5
+
 # Version 4.1.0
 
 ## Bugfixes

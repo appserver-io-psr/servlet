@@ -31,7 +31,7 @@ use AppserverIo\Lang\Reflection\ReflectionClass;
  * @link      https://github.com/appserver-io-psr/servlet
  * @link      http://www.appserver.io
  */
-class RouteTest extends \PHPUnit_Framework_TestCase
+class RouteTest extends \PHPUnit\Framework\TestCase
 {
 
     /**

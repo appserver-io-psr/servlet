@@ -360,11 +360,11 @@ class HttpServletResponseWrapper extends ServletResponseWrapper implements HttpS
     /**
      * Binds the exception to the response.
      *
-     * @param \Exception $exception The exception to bind.
+     * @param \Throwable $exception The exception to bind.
      *
      * @return void
      */
-    public function setException(\Exception $exception)
+    public function setException(\Throwable $exception)
     {
         $this->getResponse()->setException($exception);
     }
