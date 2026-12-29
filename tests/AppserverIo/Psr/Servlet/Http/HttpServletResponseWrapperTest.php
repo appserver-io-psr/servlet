@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Servlet\Http;
  * @link      https://github.com/appserver-io-psr/servlet
  * @link      http://www.appserver.io
  */
-class HttpServletResponseWrapperTest extends \PHPUnit_Framework_TestCase
+class HttpServletResponseWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,7 +41,7 @@ class HttpServletResponseWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the ServletResponse interface
-        $stub = $this->getMock('\AppserverIo\Psr\Servlet\Http\HttpServletResponseInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Servlet\Http\HttpServletResponseInterface')->getMock();
 
         // Configure the stub.
         $stub->expects($this->any())

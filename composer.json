@@ -8,7 +8,8 @@
 		"interface",
 		"servlet"
 	],
-	"authors" : [{
+	"authors" : [
+		{
 			"name" : "Tim Wagner",
 			"email" : "tw@appserver.io",
 			"homepage" : "http://www.appserver.io",
@@ -16,13 +17,13 @@
 		}
 	],
 	"require" : {
-		"php" : ">=5.4.0",
-		"appserver-io/lang" : "~3.0",
-		"appserver-io-psr/http-message" : "~1.0",
-		"ext-openssl": "*"
+		"php" : ">=8.2",
+		"appserver-io/lang" : "^6.0",
+		"appserver-io-psr/http-message" : "^2.0",
+		"ext-openssl" : "*"
 	},
 	"require-dev" : {
-		"appserver-io/build" : "~1.0"
+		"phpunit/phpunit" : "^10.5"
 	},
 	"autoload" : {
 		"psr-0" : {
